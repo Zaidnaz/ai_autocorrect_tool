@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Autocorrect Tool</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Autocorrect Tool ✨</h1>
+            <p>Start typing and let Gemini 1.5 Flash fix your mistakes in real-time.</p>
+        </header>
+
+        <main>
+            <textarea id="user-input" placeholder="Type something here..."></textarea>
+            
+            <div id="suggestion-box" class="hidden">
+                <div id="thinking-indicator">
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                </div>
+                <div id="suggestion-content">
+                    <p id="suggestion-text"></p>
+                    <button id="accept-button">Accept Suggestion</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
